@@ -1,0 +1,18 @@
+import numpy as np
+
+n = int(input("Enter the number of elements: "))
+
+numbers = list(map(int, input("Enter the integers: ").split()))
+
+arr = np.array(numbers)
+
+
+print("Maximum:", np.max(arr))
+print("Minimum:", np.min(arr))
+print("Mean: {:.2f}".format(np.mean(arr)))
+
+print("Elements at indices 1, 3, 5, ...:", arr[1::2])
+
+result = arr + 5
+
+print("Array after adding 5:", result)
